@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../bootstrap-5.0.2-dist/css/bootstrap.css">
+    <script src="../js/bootstrap.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row justify-content-center align-items-center g-2">
+            <div class="text-center">
+                <img src="../IMG/banner1.jpg" class="img-fluid" alt="" srcset="">
+            </div>
+
+        </div>
+        <div class="row justify-content-center align-items-center g-2">
+            <div class="col-12 border border-1">
+                <ul class="nav justify-content-left">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" aria-current="page">Trang chu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#modalId">Thanh toan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" aria-current="page">Lien he</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+        <div class="row justify-content-center align-items-center g-2">
+            <div class="col-12 border border-1">
+                <h3 class="text-center">DANH SACH KHACH THUE SACH</h3>
+                <div class="table-responsive">
+                    <table class="table table-primary" id="tblds">
+
+                        <tr>
+                            <th scope="col">STT</th>
+                            <th scope="col">Ho ten</th>
+                            <th scope="col">Ngay muon</th>
+                            <th scope="col">Ngay Tra</th>
+                            <th scope="col">So ngay</th>
+                            <th scope="col">The loai</th>
+                            <th scope="col">So Luong</th>
+                            <th scope="col">Don Gia</th>
+                            <th scope="col">Thanh Tien</th>
+
+                        </tr>
+
+
+
+                    </table>
+                </div>
+
+
+            </div>
+
+        </div>
+        <div class="row justify-content-center align-items-center g-2">
+            <div class="col-12 border border-1">Ma:.....-Ho Ten:....-Lop: DH19TT</div>
+
+        </div>
+
+    </div>
+
+    <!-- Modal -->
+    <!--  Modal trigger button  -->
+    <!-- <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalId">
+        Launch
+    </button> -->
+
+    <!-- Modal Body-->
+    <div class="modal fade" id="modalId" tabindex="-1" role="dialog" aria-labelledby="modalTitleId" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitleId">
+                        THONG TIN THUE
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid">
+                        <div class="container">
+                            <form>
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">Ho ten nguoi muon</label>
+                                    <div class="col-8">
+                                        <input type="text" class="form-control" id="txtht" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">Ngay muon</label>
+                                    <div class="col-8">
+                                        <input type="date" class="form-control" id="txtns" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">Ngay tra</label>
+                                    <div class="col-8">
+                                        <input type="date" class="form-control" id="txtns" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">So ngay</label>
+                                    <div class="col-8">
+                                        <input type="text" class="form-control" id="txtsdt" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">Ma sach</label>
+                                    <div class="col-8">
+                                        <input type="text" class="form-control" id="txtsdt" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">Ten Sach</label>
+                                    <div class="col-8">
+                                        <input type="text" class="form-control" id="txtsdt" />
+                                    </div>
+                                </div>
+
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">So luong</label>
+                                    <div class="col-8">
+                                        <input type="text" class="form-control" id="txtsdt" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">Gia thue</label>
+                                    <div class="col-8">
+                                        <input type="text" class="form-control" id="txtsdt" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <label class="col-4 col-form-label">Thanh Tien</label>
+                                    <div class="col-8">
+                                        <input type="text" class="form-control" id="txthp" readonly />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3 row">
+                                    <div class="col-12 d-grid">
+                                        <button type="button" class="btn btn-success" onclick="Luu()">
+                                            Luu
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+
+
+
+
+
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var i = 1;
+
+
+
+
+        function Luu() {
+            var ht, nm, nt, sn, sl, dg, tt;
+            var tl = new Array();
+
+            // ho ten: textbox
+            ht = document.getElementById("txtht").value;
+
+            var chk = document.querySelectorAll("input[type='checkbox']");
+            chk.forEach(function(ch) {
+                if (ch.checked) {
+                    nn.push(ch.value);
+                }
+            })
+
+
+
+            sdt = document.getElementById("txtsdt").value;
+            //ngay muon : date
+            nm = document.getElementById("txtns").value;
+
+            //ngay tra : date
+            nt = document.getElementById("txtns").value;
+            // dia chi : textbox
+            dc = document.getElementById("txtdc").value;
+
+            // hocphi: textbox  -- > value cua option select lstkh
+            hp = document.getElementById("lstkh").value;
+
+            // hp = document.getElementById("txthp").value;
+
+            // khoa hoc: select : text cua option
+            // lay text cua option select lstkh
+            var sel = document.getElementById("lstkh");
+            var kh = sel.options[sel.selectedIndex].text;
+
+            //luu bang
+            // có bảng --> tạo row insertRow() --> tạo cột: insertCell()
+            var tbl = document.getElementById("tblds");
+
+            // tạo row
+            var row1 = tbl.insertRow(i);
+
+            var cot1 = row1.insertCell(0);
+            var cot2 = row1.insertCell(1);
+            var cot3 = row1.insertCell(2);
+            var cot4 = row1.insertCell(3); // ngon ngu checkbox
+
+
+            var cot5 = row1.insertCell(4);
+            var cot6 = row1.insertCell(5);
+            var cot7 = row1.insertCell(6);
+            var cot8 = row1.insertCell(7);
+            var cot9 = row1.insertCell(8);
+
+
+
+            cot1.innerHTML = i;
+            cot2.innerHTML = ht;
+            cot3.innerHTML = nm;
+            cot4.innerHTML = nt;
+            cot5.innerHTML = sn;
+            cot6.innerHTML = tl;
+            cot7.innerHTML = sl;
+            cot8.innerHTML = dg;
+            cot9.innerHTML = tt;
+
+
+
+
+
+
+
+            i++;
+
+        }
+
+        function Chonkh() {
+            // alert("BBB");
+
+            // lay value cau lstkh --> xuat ra txthp
+            var hp = document.getElementById("lstkh").value;
+            document.getElementById("txthp").value = hp;
+
+        }
+    </script>
+
+</body>
+
+</html>
